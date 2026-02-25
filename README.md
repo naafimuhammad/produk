@@ -1,6 +1,3 @@
-A. Database namanya dbproduk
-<img width="1539" height="419" alt="Screenshot 2026-02-24 220548" src="https://github.com/user-attachments/assets/0830bd38-70d9-449a-a577-e33b91348fc0" />
-
 1. Create.php
 <img width="1554" height="943" alt="Screenshot 2026-02-24 214007" src="https://github.com/user-attachments/assets/6505833e-977b-4645-b567-cf986e6d248d" />
 
